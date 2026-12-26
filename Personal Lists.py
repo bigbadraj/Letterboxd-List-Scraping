@@ -33,7 +33,8 @@ LISTS_TO_COMPARE = (
     "https://letterboxd.com/bigbadraj/list/dc-movies-ranked-1/",
     "https://letterboxd.com/bigbadraj/list/a24-ranked-1/",
     "https://letterboxd.com/bigbadraj/list/pixar-ranked/",
-    "https://letterboxd.com/bigbadraj/list/best-picture-winners-ranked/"
+    "https://letterboxd.com/bigbadraj/list/best-picture-winners-ranked/",
+    "https://letterboxd.com/bigbadraj/list/christmas-ranked/"
 )
 FETCH_WORKERS = 8
 

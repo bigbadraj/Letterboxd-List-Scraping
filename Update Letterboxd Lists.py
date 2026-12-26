@@ -1171,7 +1171,8 @@ def update_letterboxd_lists():
         "Personal_dc_movies_ranked_1": "https://letterboxd.com/bigbadraj/list/dc-ranked/edit/",
         "Personal_a24_ranked_1": "https://letterboxd.com/bigbadraj/list/a24-ranked-1/edit/",
         "Personal_pixar_ranked": "https://letterboxd.com/bigbadraj/list/pixar-ranked/edit/",
-        "Personal_best_picture_winners_ranked": "https://letterboxd.com/bigbadraj/list/best-picture-winners-ranked/edit/"
+        "Personal_best_picture_winners_ranked": "https://letterboxd.com/bigbadraj/list/best-picture-winners-ranked/edit/",
+        "Personal_christmas_ranked": "https://letterboxd.com/bigbadraj/list/christmas-ranked/edit/"
     }
 
     # Dictionary of lists to update with specific descriptions
